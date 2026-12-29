@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free eBay Fee &amp; Profit Calculator (2026 Rates) | ShippityShop</title>
+<meta name="description" content="Free 2026 eBay fee and profit calculator for resellers. Calculate exact final value fees (13.6% standard / 12.7% Basic Store), $0.30/$0.40 per-order fee, buyer sales tax fee impact, Promoted Listings, Top Rated Plus discount, net profit, and ROI.">
+<link rel="canonical" href="https://tools.shippityshop.com/ebay-fee-calculator/">
+<meta name="theme-color" content="#002868">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ShippityShop">
+<meta property="og:title" content="Free eBay Fee &amp; Profit Calculator (2026 Rates)">
+<meta property="og:description" content="Calculate your exact 2026 eBay final value fee, Promoted Listings fee, net profit, and ROI—including the fee eBay charges on shipping and buyer sales tax.">
+<meta property="og:url" content="https://tools.shippityshop.com/ebay-fee-calculator/">
+<meta property="og:image" content="https://tools.shippityshop.com/images/ebay-reseller-profit-tax-tracker.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"ShippityShop eBay Fee & Profit Calculator","url":"https://tools.shippityshop.com/ebay-fee-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free browser-based 2026 eBay final value fee, Promoted Listings, and reseller net profit calculator."}
+</script>
+<style>
+:root{--navy:#002868;--navy2:#1f3864;--green:#2e7d32;--green-l:#e3f1e4;--red:#b0102f;--red-l:#fde4ea;--ink:#1b2433;--muted:#5a6578;--bg:#f5f7fb;--card:#fff;--border:#d7dfec;--r:14px}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:var(--navy)}
+.wrap{max-width:1020px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:1.25rem}
+.brand img{width:42px;height:42px;border-radius:10px}
+.brand span b{color:#ff4d6d}
+.nav-links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.nav-links a.link{color:#d6e0f5;text-decoration:none;font-weight:600;font-size:.92rem}
+.nav-links a.link:hover{color:#fff}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:11px 20px;border-radius:999px;border:none;cursor:pointer;font-size:.95rem;transition:background .15s}
+.btn:hover{background:#256b29}
+.hero{padding:28px 0 36px;text-align:center}
+.hero h1{font-size:clamp(1.65rem,4vw,2.45rem);line-height:1.15;margin:0 0 10px;font-weight:800}
+.hero p{color:#d6e0f5;max-width:680px;margin:0 auto;font-size:1.03rem}
+main{padding:32px 0 56px}
+.calc-grid{display:grid;gap:24px;grid-template-columns:1.15fr .85fr;align-items:start}
+@media (max-width:820px){.calc-grid{grid-template-columns:1fr}}
+.panel{background:var(--card);border-radius:var(--r);padding:24px;box-shadow:0 1px 3px rgba(16,24,40,.08),0 6px 18px rgba(16,24,40,.05)}
+.panel h2{margin:0 0 16px;font-size:1.2rem;color:var(--navy)}
+.field{margin-bottom:15px}
+.field label{display:flex;justify-content:space-between;align-items:baseline;font-weight:600;font-size:.93rem;margin-bottom:6px;color:var(--ink)}
+.field .hint{font-weight:400;font-size:.82rem;color:var(--muted)}
+.input-row{display:flex;align-items:center;border:1.5px solid var(--border);border-radius:10px;background:#fff;overflow:hidden}
+.input-row:focus-within{border-color:var(--navy);box-shadow:0 0 0 3px rgba(0,40,104,.12)}
+.input-row span{padding:0 11px;color:var(--muted);font-weight:700;background:#f7f9fc;align-self:stretch;display:flex;align-items:center;border-right:1px solid var(--border)}
+.input-row span.sfx{border-right:none;border-left:1px solid var(--border)}
+.input-row input,.input-row select{flex:1;border:none;padding:10px 12px;font-size:1rem;font-family:inherit;outline:none;min-width:0;background:#fff;color:var(--ink)}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media (max-width:520px){.two-col{grid-template-columns:1fr}}
+.presets{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{background:#eef2f9;color:var(--navy);border:1px solid #d4ddec;border-radius:999px;padding:4px 10px;font-size:.8rem;font-weight:600;cursor:pointer}
+.chip:hover{background:#dde6f5}
+.check{display:flex;align-items:center;gap:8px;font-size:.89rem;color:var(--muted);margin-top:8px;cursor:pointer}
+.check input{width:16px;height:16px}
+.result-box{background:var(--navy);color:#fff;border-radius:12px;padding:22px;text-align:center;margin-bottom:18px}
+.result-box .k{font-size:.88rem;text-transform:uppercase;letter-spacing:.7px;color:#b8c9ea;font-weight:700}
+.result-box .v{font-size:clamp(2.2rem,5vw,3rem);font-weight:800;line-height:1.1;margin:6px 0}
+.result-box .sub{font-size:.9rem;color:#d6e0f5}
+.result-box.warn{background:var(--red)}
+.metrics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.metric{background:#f5f7fb;border:1px solid var(--border);border-radius:10px;padding:10px 12px;text-align:center}
+.metric .mk{font-size:.78rem;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);font-weight:700}
+.metric .mv{font-size:1.2rem;font-weight:800;color:var(--navy);margin-top:2px}
+.breakdown{width:100%;border-collapse:collapse;font-size:.93rem}
+.breakdown td{padding:7px 0;border-bottom:1px solid #edf1f7}
+.breakdown td:last-child{text-align:right;font-weight:700;font-variant-numeric:tabular-nums}
+.breakdown tr.total td{border-bottom:none;padding-top:11px;color:var(--green);font-size:1rem}
+.breakdown tr.loss td{border-bottom:none;padding-top:11px;color:var(--red);font-size:1rem}
+.upsell{margin-top:22px;background:#eef5ee;border:1.5px solid #c5e0c6;border-radius:var(--r);padding:20px}
+.upsell h3{margin:0 0 6px;font-size:1.05rem;color:#1b5e20}
+.upsell p{margin:0 0 14px;font-size:.92rem;color:#2b3a2e}
+.upsell-links{display:flex;flex-wrap:wrap;gap:10px}
+.upsell a.sec{display:inline-block;background:#fff;color:var(--navy);border:1.5px solid var(--navy);text-decoration:none;font-weight:700;padding:10px 16px;border-radius:999px;font-size:.9rem}
+.faq{margin-top:36px;background:#fff;border-radius:var(--r);padding:24px;box-shadow:0 1px 3px rgba(16,24,40,.06)}
+.faq h2{margin:0 0 12px;color:var(--navy);font-size:1.25rem}
+.faq p{margin:0 0 12px;color:var(--muted);font-size:.95rem}
+footer{background:#001a45;color:#aab7d1;font-size:.88rem;padding:24px 0;text-align:center}
+footer a{color:#fff}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="../" aria-label="ShippityShop home">
+      <img src="../images/logo-mark-128.png" width="42" height="42" alt="ShippityShop logo">
+      <span>Shippity<b>Shop</b></span>
+    </a>
+    <div class="nav-links">
+      <a class="link" href="../auction-calculator/">Max-Bid Calculator</a>
+      <a class="btn" href="https://shippityshopdigital.etsy.com">Full Spreadsheets on Etsy</a>
+    </div>
+  </div>
+  <div class="wrap hero">
+    <h1>Free eBay Fee &amp; Profit Calculator (2026)</h1>
+    <p>See your exact eBay final value fee, Promoted Listings ad fee, net profit, and ROI&mdash;including the fee eBay charges on shipping and buyer sales tax.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="calc-grid">
+    <section class="panel" aria-label="eBay calculator inputs">
+      <h2>1. Sale &amp; cost details</h2>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="soldPrice">Item sold price</label>
+          <div class="input-row"><span>$</span><input id="soldPrice" type="number" min="0" step="0.01" value="75"></div>
+        </div>
+        <div class="field">
+          <label for="buyerShip">Shipping charged <span class="hint">Paid by buyer</span></label>
+          <div class="input-row"><span>$</span><input id="buyerShip" type="number" min="0" step="0.01" value="9.95"></div>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="itemCost">Item cost (COGS)</label>
+          <div class="input-row"><span>$</span><input id="itemCost" type="number" min="0" step="0.01" value="25"></div>
+        </div>
+        <div class="field">
+          <label for="actualShip">Your shipping &amp; supplies</label>
+          <div class="input-row"><span>$</span><input id="actualShip" type="number" min="0" step="0.01" value="8.50"></div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="feePreset">eBay category &amp; store tier <span class="hint">2026 US rates</span></label>
+        <div class="input-row">
+          <select id="feePreset">
+            <option value="13.6|7500|2.35|1" selected>Most Categories &mdash; No Store / Starter (13.6%)</option>
+            <option value="12.7|2500|2.35|1">Most Categories &mdash; Basic Store+ (12.7%)</option>
+            <option value="15.3|7500|2.35|1">Books, Movies &amp; Music &mdash; No Store (15.3%)</option>
+            <option value="14.95|2500|2.35|1">Books, Movies &amp; Music &mdash; Basic Store+ (14.95%)</option>
+            <option value="6.7|7500|2.35|1">Guitars &amp; Basses (6.7%)</option>
+            <option value="8.0|999999|8.0|0">Sneakers over $150 (8.0%, no per-order fee)</option>
+            <option value="custom">Custom fee %</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="two-col">
+        <div class="field">
+          <label for="fvfRate">Final value fee %</label>
+          <div class="input-row"><input id="fvfRate" type="number" min="0" max="99" step="0.05" value="13.6"><span class="sfx">%</span></div>
+        </div>
+        <div class="field">
+          <label for="adRate">Promoted Listings <span class="hint">Optional ad rate</span></label>
+          <div class="input-row"><input id="adRate" type="number" min="0" max="99" step="0.1" value="0"><span class="sfx">%</span></div>
+          <div class="presets">
+            <button type="button" class="chip" data-target="adRate" data-val="0">0%</button>
+            <button type="button" class="chip" data-target="adRate" data-val="2">2%</button>
+            <button type="button" class="chip" data-target="adRate" data-val="5">5%</button>
+            <button type="button" class="chip" data-target="adRate" data-val="8">8%</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="buyerTax">Estimated buyer sales tax <span class="hint">eBay charges FVF on tax too</span></label>
+        <div class="input-row"><input id="buyerTax" type="number" min="0" max="25" step="0.1" value="8.0"><span class="sfx">%</span></div>
+        <div class="presets">
+          <button type="button" class="chip" data-target="buyerTax" data-val="0">0%</button>
+          <button type="button" class="chip" data-target="buyerTax" data-val="7">7%</button>
+          <button type="button" class="chip" data-target="buyerTax" data-val="8">8% US avg</button>
+          <button type="button" class="chip" data-target="buyerTax" data-val="10">10%</button>
+        </div>
+      </div>
+
+      <label class="check">
+        <input id="trp" type="checkbox">
+        Top Rated Plus seller (10% discount on variable final value fee)
+      </label>
+    </section>
+
+    <section class="panel" aria-label="Calculated profit">
+      <h2>2. Net profit &amp; fee breakdown</h2>
+
+      <div id="resultBox" class="result-box">
+        <div class="k">Estimated Net Profit</div>
+        <div id="netProfit" class="v">$0.00</div>
+        <div id="resultSub" class="sub">After all eBay fees, shipping, and item cost</div>
+      </div>
+
+      <div class="metrics">
+        <div class="metric">
+          <div class="mk">ROI on Cost</div>
+          <div id="roiVal" class="mv">0%</div>
+        </div>
+        <div class="metric">
+          <div class="mk">Profit Margin</div>
+          <div id="marginVal" class="mv">0%</div>
+        </div>
+      </div>
+
+      <table class="breakdown">
+        <tbody>
+          <tr><td>Gross revenue (item + buyer shipping)</td><td id="bGross">$0.00</td></tr>
+          <tr><td>Est. buyer sales tax (collected by eBay)</td><td id="bTax">$0.00</td></tr>
+          <tr><td>Fee basis (revenue + buyer tax)</td><td id="bBasis">$0.00</td></tr>
+          <tr><td>eBay final value fee + per-order fee</td><td id="bFvf">-$0.00</td></tr>
+          <tr id="adRow"><td>Promoted Listings ad fee</td><td id="bAd">-$0.00</td></tr>
+          <tr><td>Total eBay fees (<span id="bEffRate">0%</span> of revenue)</td><td id="bTotalFee">-$0.00</td></tr>
+          <tr><td>Item cost + your shipping/supplies</td><td id="bCosts">-$0.00</td></tr>
+          <tr id="netRow" class="total"><td>Net profit</td><td id="bNet">$0.00</td></tr>
+        </tbody>
+      </table>
+
+      <div class="upsell">
+        <h3>Track every flip for Schedule C tax time</h3>
+        <p>Log unlimited eBay, Mercari, and auction sales with automatic fee tracking, monthly P&amp;L dashboards, inventory status, and mileage in Excel or Google Sheets.</p>
+        <div class="upsell-links">
+          <a class="btn" href="https://www.etsy.com/listing/4602048745">Reseller Profit &amp; Tax Tracker &rarr;</a>
+          <a class="sec" href="https://www.etsy.com/listing/4602074944">Auction Flipper Bundle (Save 30%)</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <section class="faq">
+    <h2>How 2026 eBay seller fees work</h2>
+    <p><strong>Final value fee basis:</strong> eBay calculates its percentage fee on the <em>total amount of the sale</em>, which includes the item price, shipping charged to the buyer, and buyer sales tax collected by eBay. Ignoring buyer sales tax typically understates fees by 1%&ndash;1.5% of the item price.</p>
+    <p><strong>Per-order fee:</strong> eBay charges $0.30 for orders of $10.00 or less and $0.40 for orders over $10.00 (waived on Sneakers over $150).</p>
+    <p><strong>Sourcing at auctions?</strong> Use our <a href="../auction-calculator/">Free Auction Max-Bid Calculator</a> to work backward from your target eBay sale price before placing a bid on HiBid, Proxibid, or GovDeals.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="../">ShippityShop Home</a> &middot; <a href="../auction-calculator/">Max-Bid Calculator</a> &middot; <a href="https://shippityshopdigital.etsy.com">Etsy Shop</a></p>
+    <p>For estimating only; verify current rates in your eBay Seller Hub. Not tax, legal, or financial advice.</p>
+    <p>&copy; <span id="yr">2026</span> ShippityShop.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var $ = function(id){ return document.getElementById(id); };
+  var fmt = function(n){
+    var s = Math.abs(n).toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+    return (n < 0 ? '-$' : '$') + s;
+  };
+
+  function getTier(){
+    var v = $('feePreset').value;
+    if (v === 'custom') return { cap: 7500, over: 2.35, hasPerOrder: true };
+    var p = v.split('|');
+    return { rate: parseFloat(p[0]), cap: parseFloat(p[1]), over: parseFloat(p[2]), hasPerOrder: p[3] === '1' };
+  }
+
+  function calc(){
+    var sold = Math.max(0, parseFloat($('soldPrice').value) || 0);
+    var buyerShip = Math.max(0, parseFloat($('buyerShip').value) || 0);
+    var itemCost = Math.max(0, parseFloat($('itemCost').value) || 0);
+    var actualShip = Math.max(0, parseFloat($('actualShip').value) || 0);
+    var fvfPct = Math.max(0, parseFloat($('fvfRate').value) || 0) / 100;
+    var adPct = Math.max(0, parseFloat($('adRate').value) || 0) / 100;
+    var taxPct = Math.max(0, parseFloat($('buyerTax').value) || 0) / 100;
+    var trp = $('trp').checked;
+    var tier = getTier();
+
+    var gross = sold + buyerShip;
+    var estTax = gross * taxPct;
+    var basis = gross + estTax;
+
+    var varFvf = 0;
+    if (basis <= tier.cap) {
+      varFvf = basis * fvfPct;
+    } else {
+      varFvf = tier.cap * fvfPct + (basis - tier.cap) * (tier.over / 100);
+    }
+    if (trp) varFvf *= 0.9;
+
+    var perOrder = 0;
+    if (gross > 0 && tier.hasPerOrder) {
+      perOrder = basis <= 10 ? 0.30 : 0.40;
+    }
+    var fvfTotal = varFvf + perOrder;
+    var adFee = basis * adPct;
+    var totalFees = fvfTotal + adFee;
+    var totalCosts = itemCost + actualShip;
+    var net = gross - totalFees - totalCosts;
+
+    var effRate = gross > 0 ? (totalFees / gross) * 100 : 0;
+    var roi = totalCosts > 0 ? (net / totalCosts) * 100 : 0;
+    var margin = gross > 0 ? (net / gross) * 100 : 0;
+
+    $('netProfit').textContent = fmt(net);
+    $('resultBox').className = 'result-box' + (net < 0 ? ' warn' : '');
+    $('resultSub').textContent = net < 0
+      ? 'This price loses money after eBay fees and costs'
+      : 'You keep ' + fmt(gross - totalFees) + ' after eBay payout';
+
+    $('roiVal').textContent = (totalCosts > 0 ? roi.toFixed(1) + '%' : '—');
+    $('marginVal').textContent = (gross > 0 ? margin.toFixed(1) + '%' : '—');
+
+    $('bGross').textContent = fmt(gross);
+    $('bTax').textContent = fmt(estTax);
+    $('bBasis').textContent = fmt(basis);
+    $('bFvf').textContent = '-' + fmt(fvfTotal);
+    $('bAd').textContent = '-' + fmt(adFee);
+    $('adRow').style.display = adFee > 0 ? '' : 'none';
+    $('bEffRate').textContent = effRate.toFixed(1) + '%';
+    $('bTotalFee').textContent = '-' + fmt(totalFees);
+    $('bCosts').textContent = '-' + fmt(totalCosts);
+    $('bNet').textContent = fmt(net);
+    $('netRow').className = net < 0 ? 'loss' : 'total';
+  }
+
+  $('feePreset').addEventListener('change', function(){
+    if (this.value !== 'custom') {
+      $('fvfRate').value = this.value.split('|')[0];
+    }
+    calc();
+  });
+  $('fvfRate').addEventListener('input', function(){
+    $('feePreset').value = 'custom';
+    calc();
+  });
+
+  document.querySelectorAll('input').forEach(function(el){
+    el.addEventListener('input', calc);
+    el.addEventListener('change', calc);
+  });
+  document.querySelectorAll('.chip').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      $(btn.dataset.target).value = btn.dataset.val;
+      calc();
+    });
+  });
+
+  $('yr').textContent = new Date().getFullYear();
+  calc();
+})();
+</script>
+</body>
+</html>

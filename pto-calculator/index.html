@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Free 2027 PTO &amp; Vacation Accrual Calculator | ShippityShop</title>
+<meta name="description" content="Free 2027 PTO accrual calculator. Calculate vacation hours earned per paycheck (biweekly, semi-monthly, weekly, monthly), plan 2027 time off, spot negative balances, check carryover limits, and estimate PTO payout value.">
+<link rel="canonical" href="https://tools.shippityshop.com/pto-calculator/">
+<meta name="theme-color" content="#002868">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ShippityShop">
+<meta property="og:title" content="Free 2027 PTO &amp; Vacation Accrual Calculator">
+<meta property="og:description" content="Calculate PTO earned per paycheck, map out 2027 vacations month by month, check use-it-or-lose-it carryover limits, and estimate payout value.">
+<meta property="og:url" content="https://tools.shippityshop.com/pto-calculator/">
+<meta property="og:image" content="https://tools.shippityshop.com/images/pto-time-off-tracker-2027.jpg">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"ShippityShop 2027 PTO & Vacation Accrual Calculator","url":"https://tools.shippityshop.com/pto-calculator/","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free browser-based 2027 PTO and vacation accrual calculator with paycheck accrual rates, month-by-month balance projection, accrual caps, carryover limits, and payout value."}
+</script>
+<style>
+:root{--navy:#002868;--navy2:#1f3864;--blue:#2563eb;--green:#2e7d32;--green-l:#e3f1e4;--amber:#b45309;--amber-l:#fef3c7;--red:#b0102f;--red-l:#fde4ea;--ink:#1b2433;--muted:#5a6578;--bg:#f5f7fb;--card:#fff;--border:#d7dfec;--r:14px}
+*{box-sizing:border-box}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+a{color:var(--navy)}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+header{background:var(--navy);color:#fff}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;color:#fff;text-decoration:none;font-weight:800;font-size:1.25rem}
+.brand img{width:42px;height:42px;border-radius:10px}
+.brand span b{color:#ff4d6d}
+.nav-links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.nav-links a.link{color:#d6e0f5;text-decoration:none;font-weight:600;font-size:.92rem}
+.nav-links a.link:hover{color:#fff}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:10px 18px;border-radius:999px;border:none;cursor:pointer;font-size:.92rem;transition:background .15s}
+.btn:hover{background:#256b29}
+.btn.sec{background:#fff;color:var(--navy);border:1.5px solid var(--border)}
+.btn.sec:hover{background:#eef2f9}
+.hero{padding:28px 0 36px;text-align:center}
+.hero h1{font-size:clamp(1.65rem,4vw,2.45rem);line-height:1.15;margin:0 0 10px;font-weight:800}
+.hero p{color:#d6e0f5;max-width:700px;margin:0 auto;font-size:1.03rem}
+main{padding:32px 0 56px}
+.panel{background:var(--card);border-radius:var(--r);padding:24px;box-shadow:0 1px 3px rgba(16,24,40,.08),0 6px 18px rgba(16,24,40,.05);margin-bottom:24px}
+.panel h2{margin:0 0 14px;font-size:1.2rem;color:var(--navy)}
+.top-bar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.top-bar h2{margin:0}
+.actions{display:flex;gap:8px;flex-wrap:wrap}
+.form-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media (max-width:820px){.form-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:540px){.form-grid{grid-template-columns:1fr}}
+.field label{display:flex;justify-content:space-between;align-items:baseline;font-weight:600;font-size:.9rem;margin-bottom:6px;color:var(--ink)}
+.field .hint{font-weight:400;font-size:.78rem;color:var(--muted)}
+.input-row{display:flex;align-items:center;border:1.5px solid var(--border);border-radius:10px;background:#fff;overflow:hidden}
+.input-row:focus-within{border-color:var(--navy);box-shadow:0 0 0 3px rgba(0,40,104,.12)}
+.input-row span{padding:0 10px;color:var(--muted);font-weight:700;font-size:.86rem;background:#f7f9fc;align-self:stretch;display:flex;align-items:center;border-right:1px solid var(--border)}
+.input-row input,.input-row select{flex:1;border:none;padding:9px 11px;font-size:.98rem;font-family:inherit;outline:none;min-width:0;background:#fff;color:var(--ink)}
+.presets{display:flex;flex-wrap:wrap;gap:6px;margin-top:7px}
+.chip{background:#eef2f9;color:var(--navy);border:1px solid #d4ddec;border-radius:999px;padding:3px 9px;font-size:.78rem;font-weight:600;cursor:pointer}
+.chip:hover{background:#dde6f5}
+.table-wrap{overflow-x:auto}
+table.trips{width:100%;border-collapse:collapse;min-width:520px}
+table.trips th{text-align:left;font-size:.78rem;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);padding:8px 6px;border-bottom:2px solid var(--border)}
+table.trips td{padding:7px 6px;border-bottom:1px solid #edf1f7;vertical-align:middle}
+table.trips input,table.trips select{width:100%;padding:8px 10px;border:1.5px solid var(--border);border-radius:8px;font-size:.94rem;font-family:inherit;color:var(--ink);background:#fff}
+table.trips input:focus,table.trips select:focus{outline:none;border-color:var(--navy);box-shadow:0 0 0 3px rgba(0,40,104,.1)}
+.del-btn{background:none;border:none;color:var(--muted);font-size:1.2rem;cursor:pointer;padding:4px 8px;border-radius:6px}
+.del-btn:hover{background:var(--red-l);color:var(--red)}
+.banner{display:none;border-radius:10px;padding:12px 14px;font-size:.92rem;font-weight:600;margin-bottom:14px}
+.banner.red{background:var(--red-l);color:var(--red);border:1px solid #f5b7c4}
+.banner.amber{background:var(--amber-l);color:var(--amber);border:1px solid #f6d58b}
+.kpi-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-bottom:20px}
+@media (max-width:860px){.kpi-grid{grid-template-columns:1fr 1fr}}
+@media (max-width:480px){.kpi-grid{grid-template-columns:1fr}}
+.kpi{background:#f7f9fc;border:1.5px solid #e1e8f4;border-radius:12px;padding:16px}
+.kpi .k{font-size:.75rem;text-transform:uppercase;letter-spacing:.45px;color:var(--muted);font-weight:700}
+.kpi .v{font-size:1.55rem;font-weight:800;color:var(--navy);margin-top:4px;line-height:1.15;font-variant-numeric:tabular-nums}
+.kpi .v.good{color:var(--green)}
+.kpi .v.bad{color:var(--red)}
+.kpi .s{font-size:.82rem;color:var(--muted);margin-top:4px}
+.chart-box{margin:8px 0 20px}
+.chart-legend{display:flex;gap:16px;flex-wrap:wrap;font-size:.84rem;color:var(--muted);margin-bottom:8px}
+.chart-legend span{display:inline-flex;align-items:center;gap:6px;font-weight:600}
+.dot{width:12px;height:4px;border-radius:2px;display:inline-block}
+svg.chart{width:100%;height:auto;display:block;background:#fafcff;border:1px solid #e6ecf5;border-radius:10px}
+table.sched{width:100%;border-collapse:collapse;font-size:.91rem;min-width:620px}
+table.sched th{text-align:left;font-size:.76rem;text-transform:uppercase;letter-spacing:.5px;color:var(--muted);padding:9px 8px;border-bottom:2px solid var(--border)}
+table.sched td{padding:9px 8px;border-bottom:1px solid #edf1f7;font-variant-numeric:tabular-nums}
+table.sched td.num,table.sched th.num{text-align:right}
+.pill{display:inline-block;padding:2px 8px;border-radius:999px;font-size:.75rem;font-weight:700}
+.pill.ok{background:var(--green-l);color:#1b5e20}
+.pill.neg{background:var(--red-l);color:var(--red)}
+.pill.cap{background:var(--amber-l);color:var(--amber)}
+.upsell{background:#eef5ee;border:1.5px solid #c5e0c6;border-radius:var(--r);padding:22px;margin-top:20px}
+.upsell h3{margin:0 0 6px;font-size:1.08rem;color:#1b5e20}
+.upsell p{margin:0 0 14px;font-size:.93rem;color:#2b3a2e}
+.upsell-links{display:flex;gap:10px;flex-wrap:wrap}
+.faq{background:var(--card);border-radius:var(--r);padding:24px;box-shadow:0 1px 3px rgba(16,24,40,.08)}
+.faq h2{margin:0 0 14px;font-size:1.2rem;color:var(--navy)}
+.faq h3{margin:16px 0 6px;font-size:1rem;color:var(--ink)}
+.faq p{margin:0;font-size:.93rem;color:var(--muted)}
+footer{background:#001a45;color:#aab7d1;font-size:.88rem;padding:26px 0;text-align:center}
+footer a{color:#fff}
+footer p{margin:.35em 0}
+@media (max-width:600px){.nav-links a.link{display:none}}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="../" aria-label="ShippityShop home">
+      <img src="../images/logo-mark-128.png" width="42" height="42" alt="ShippityShop winged box logo">
+      <span>Shippity<b>Shop</b></span>
+    </a>
+    <div class="nav-links">
+      <a class="link" href="../auction-calculator/">Max-Bid Calculator</a>
+      <a class="link" href="../ebay-fee-calculator/">eBay Fee Calculator</a>
+      <a class="link" href="../debt-payoff-calculator/">Debt Payoff Calculator</a>
+      <a class="btn" href="https://shippityshopdigital.etsy.com">Etsy Shop</a>
+    </div>
+  </div>
+  <div class="wrap hero">
+    <h1>Free 2027 PTO &amp; Vacation Accrual Calculator</h1>
+    <p>See how much PTO you earn every paycheck, map out your 2027 vacations month by month, catch negative balances before you book, and check use-it-or-lose-it carryover limits.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="panel" aria-label="PTO policy settings">
+    <h2>1. Your 2027 PTO Policy</h2>
+    <div class="form-grid">
+      <div class="field">
+        <label for="schedule">Accrual Schedule</label>
+        <div class="input-row">
+          <select id="schedule">
+            <option value="biweekly" selected>Biweekly (26 pay periods)</option>
+            <option value="semimonthly">Semi-Monthly (24 pay periods)</option>
+            <option value="weekly">Weekly (52 pay periods)</option>
+            <option value="monthly">Monthly (12 pay periods)</option>
+            <option value="lumpsum">Lump Sum (100% on Jan 1)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="annualHours">Annual PTO Grant <span class="hint" id="annualDaysHint">15.0 days</span></label>
+        <div class="input-row">
+          <input id="annualHours" type="number" min="0" max="1000" step="1" value="120">
+          <span>hrs/yr</span>
+        </div>
+        <div class="presets">
+          <button type="button" class="chip" data-annual="80">80h (10d)</button>
+          <button type="button" class="chip" data-annual="120">120h (15d)</button>
+          <button type="button" class="chip" data-annual="160">160h (20d)</button>
+          <button type="button" class="chip" data-annual="200">200h (25d)</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="hoursPerDay">Hours per Workday</label>
+        <div class="input-row">
+          <input id="hoursPerDay" type="number" min="1" max="24" step="0.5" value="8">
+          <span>hrs/day</span>
+        </div>
+        <div class="presets">
+          <button type="button" class="chip" data-hpd="7.5">7.5h</button>
+          <button type="button" class="chip" data-hpd="8">8h</button>
+          <button type="button" class="chip" data-hpd="10">10h</button>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="startHours">Jan 1 Starting Balance <span class="hint">Carryover from 2026</span></label>
+        <div class="input-row">
+          <input id="startHours" type="number" min="0" max="1000" step="0.5" value="24">
+          <span>hrs</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="maxCap">Max Accrual Cap <span class="hint">0 = no cap</span></label>
+        <div class="input-row">
+          <input id="maxCap" type="number" min="0" max="1000" step="1" value="0">
+          <span>hrs</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="carryoverCap">Year-End Carryover Limit <span class="hint">0 = unlimited</span></label>
+        <div class="input-row">
+          <input id="carryoverCap" type="number" min="0" max="1000" step="1" value="40">
+          <span>hrs</span>
+        </div>
+      </div>
+
+      <div class="field">
+        <label for="hourlyRate">Hourly Wage (Optional) <span class="hint">For payout estimate</span></label>
+        <div class="input-row">
+          <span>$</span>
+          <input id="hourlyRate" type="number" min="0" max="1000" step="0.5" value="0" placeholder="0.00">
+          <span>/hr</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" aria-label="Planned 2027 time off">
+    <div class="top-bar">
+      <h2>2. Planned 2027 Time Off</h2>
+      <div class="actions">
+        <button type="button" class="btn" id="addTripBtn">+ Add Time Off</button>
+        <button type="button" class="btn sec" id="sampleBtn">Load Sample</button>
+        <button type="button" class="btn sec" id="clearBtn">Clear</button>
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table class="trips">
+        <thead>
+          <tr>
+            <th style="width:44%">Trip / Reason</th>
+            <th style="width:26%">2027 Month</th>
+            <th style="width:22%">Hours Off</th>
+            <th style="width:8%"></th>
+          </tr>
+        </thead>
+        <tbody id="tripRows"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="panel" aria-label="2027 PTO projection">
+    <h2>3. Your 2027 PTO Balance &amp; Accrual Schedule</h2>
+    <div id="negBanner" class="banner red"></div>
+    <div id="capBanner" class="banner amber"></div>
+
+    <div class="kpi-grid">
+      <div class="kpi">
+        <div class="k">Accrual per Paycheck</div>
+        <div class="v" id="kpiPerCheck">—</div>
+        <div class="s" id="kpiPerCheckSub">—</div>
+      </div>
+      <div class="kpi">
+        <div class="k">2027 Planned Time Off</div>
+        <div class="v" id="kpiUsed">—</div>
+        <div class="s" id="kpiUsedSub">—</div>
+      </div>
+      <div class="kpi">
+        <div class="k">Year-End Balance (Dec 31)</div>
+        <div class="v" id="kpiEnd">—</div>
+        <div class="s" id="kpiEndSub">—</div>
+      </div>
+      <div class="kpi">
+        <div class="k">Use-It-or-Lose-It Risk</div>
+        <div class="v" id="kpiRisk">—</div>
+        <div class="s" id="kpiRiskSub">—</div>
+      </div>
+    </div>
+
+    <div class="chart-box">
+      <div class="chart-legend">
+        <span><i class="dot" style="background:#002868"></i> Month-End PTO Balance (hrs)</span>
+        <span id="carryLegend" style="display:none"><i class="dot" style="background:#b45309"></i> Year-End Carryover Limit</span>
+      </div>
+      <svg id="ptoChart" class="chart" viewBox="0 0 800 240" role="img" aria-label="2027 month-by-month PTO balance chart"></svg>
+    </div>
+
+    <div class="table-wrap">
+      <table class="sched">
+        <thead>
+          <tr>
+            <th>2027 Month</th>
+            <th class="num">Pay Periods</th>
+            <th class="num">Accrued</th>
+            <th class="num">Time Off</th>
+            <th class="num">Ending Balance</th>
+            <th class="num">Days</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody id="schedRows"></tbody>
+      </table>
+    </div>
+
+    <!-- PTO / Time-Off Tracker 2027 Etsy listing link: replace https://shippityshopdigital.etsy.com with https://www.etsy.com/listing/LISTING_ID when live -->
+    <div class="upsell">
+      <h3>Managing PTO for a team or want a saved 2027 calendar in Excel or Google Sheets?</h3>
+      <p>Our <strong>PTO / Time-Off Tracker 2027</strong> spreadsheet tracks up to 50 employees, automatic accruals, carryover rules, US holidays, conflict alerts, and a visual 12-month calendar&mdash;one-time price, zero subscriptions.</p>
+      <div class="upsell-links">
+        <a class="btn" href="https://shippityshopdigital.etsy.com">Follow ShippityShop on Etsy</a>
+        <a class="btn sec" href="../">Explore All Templates</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq">
+    <h2>2027 PTO Accrual FAQ</h2>
+    <h3>How is biweekly PTO accrual calculated for 2027?</h3>
+    <p>Divide your annual PTO hours by <strong>26 pay periods</strong>. For example, 120 hours per year (15 eight-hour days) equals <strong>4.62 hours per biweekly paycheck</strong>. In 2027, a standard Friday biweekly schedule starting January 8 has two 3-paycheck months (April and October), which this calculator models automatically.</p>
+    <h3>What is the difference between an accrual cap and a year-end carryover limit?</h3>
+    <p>An <strong>accrual cap</strong> stops you from earning new PTO whenever your balance hits the ceiling during the year until you take time off. A <strong>year-end carryover limit</strong> (use-it-or-lose-it) lets you accrue all year, then forfeits any unused hours above the limit on December 31.</p>
+    <h3>How do I estimate PTO payout value?</h3>
+    <p>Enter your hourly wage (or divide annual salary by 2,080 hours) to see the gross dollar value of your projected year-end balance and any hours at risk of forfeiture. Payout rules vary by state and employer policy.</p>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><a href="../">ShippityShop Home</a> &middot; <a href="../auction-calculator/">Free Max-Bid Calculator</a> &middot; <a href="../ebay-fee-calculator/">Free eBay Fee Calculator</a> &middot; <a href="../debt-payoff-calculator/">Free Debt Payoff Calculator</a> &middot; <a href="https://shippityshopdigital.etsy.com">Etsy Shop</a></p>
+    <p>Organizing and estimating tool only, not HR, legal, or payroll advice. Check your employer handbook for exact accrual dates and carryover rules.</p>
+    <p>&copy; <span id="yr">2026</span> ShippityShop.</p>
+  </div>
+</footer>
+
+<script>
+(function(){
+  const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+  // Exact 2027 pay-period counts per month
+  const PAY_COUNTS_2027 = {
+    biweekly:    [2,2,2,3,2,2,2,2,2,3,2,2], // 26 Fridays starting Jan 8, 2027
+    semimonthly: [2,2,2,2,2,2,2,2,2,2,2,2], // 24
+    weekly:      [5,4,4,5,4,4,5,4,4,5,4,4], // 52 Fridays in 2027 (Jan 1..Dec 31 has 53 Fridays; standard 52-wk model: 52)
+    monthly:     [1,1,1,1,1,1,1,1,1,1,1,1], // 12
+    lumpsum:     [1,0,0,0,0,0,0,0,0,0,0,0]  // 1 grant on Jan 1
+  };
+  const PERIODS_TOTAL = { biweekly: 26, semimonthly: 24, weekly: 52, monthly: 12, lumpsum: 1 };
+  const SAMPLE_TRIPS = [
+    { name: 'Spring Break', month: 3, hours: 24 },
+    { name: 'Summer Vacation', month: 6, hours: 40 },
+    { name: 'Thanksgiving Week', month: 10, hours: 24 },
+    { name: 'Holiday Break', month: 11, hours: 32 }
+  ];
+
+  const scheduleEl = document.getElementById('schedule');
+  const annualEl = document.getElementById('annualHours');
+  const hpdEl = document.getElementById('hoursPerDay');
+  const startEl = document.getElementById('startHours');
+  const maxCapEl = document.getElementById('maxCap');
+  const carryEl = document.getElementById('carryoverCap');
+  const wageEl = document.getElementById('hourlyRate');
+  const tripRowsEl = document.getElementById('tripRows');
+
+  const fmtH = n => (Math.round(n * 100) / 100).toLocaleString('en-US', { maximumFractionDigits: 2 }) + ' hrs';
+  const fmtD = (h, hpd) => (h / hpd).toFixed(1) + ' days';
+  const fmt$ = n => '$' + Math.round(n).toLocaleString('en-US');
+
+  function createTripRow(t = { name: '', month: 5, hours: 8 }) {
+    const tr = document.createElement('tr');
+    const opts = MONTHS.map((m, idx) => '<option value="' + idx + '"' + (idx === t.month ? ' selected' : '') + '>' + m + ' 2027</option>').join('');
+    tr.innerHTML =
+      '<td><input type="text" class="t-name" placeholder="e.g. Family Trip" value="' + (t.name || '').replace(/"/g, '&quot;') + '"></td>' +
+      '<td><select class="t-month">' + opts + '</select></td>' +
+      '<td><input type="number" class="t-hours" min="0" max="500" step="0.5" value="' + (t.hours ?? 0) + '"></td>' +
+      '<td><button type="button" class="del-btn" title="Remove">&times;</button></td>';
+    tr.querySelectorAll('input,select').forEach(el => el.addEventListener('input', update));
+    tr.querySelector('.del-btn').addEventListener('click', () => { tr.remove(); update(); });
+    tripRowsEl.appendChild(tr);
+  }
+
+  function readTripsByMonth() {
+    const byM = Array(12).fill(0);
+    let total = 0;
+    tripRowsEl.querySelectorAll('tr').forEach(tr => {
+      const m = parseInt(tr.querySelector('.t-month').value, 10);
+      const h = Math.max(0, parseFloat(tr.querySelector('.t-hours').value) || 0);
+      if (m >= 0 && m < 12) { byM[m] += h; total += h; }
+    });
+    return { byM, total };
+  }
+
+  function drawChart(balances, carryCap) {
+    const svg = document.getElementById('ptoChart');
+    const W = 800, H = 240, padL = 52, padR = 20, padT = 18, padB = 34;
+    const plotW = W - padL - padR, plotH = H - padT - padB;
+    const minVal = Math.min(0, ...balances);
+    const maxVal = Math.max(10, carryCap || 0, ...balances) * 1.1;
+    const span = (maxVal - minVal) || 1;
+    const xAt = i => padL + (i / 11) * plotW;
+    const yAt = v => padT + ((maxVal - v) / span) * plotH;
+
+    let html = '';
+    const steps = 4;
+    for (let s = 0; s <= steps; s++) {
+      const val = minVal + (span * s) / steps;
+      const y = yAt(val);
+      html += '<line x1="' + padL + '" y1="' + y.toFixed(1) + '" x2="' + (W - padR) + '" y2="' + y.toFixed(1) + '" stroke="#e6ecf5" stroke-width="1"/>';
+      html += '<text x="' + (padL - 8) + '" y="' + (y + 4).toFixed(1) + '" text-anchor="end" font-size="11" fill="#5a6578">' + Math.round(val) + 'h</text>';
+    }
+    if (minVal < 0) {
+      const y0 = yAt(0);
+      html += '<line x1="' + padL + '" y1="' + y0.toFixed(1) + '" x2="' + (W - padR) + '" y2="' + y0.toFixed(1) + '" stroke="#b0102f" stroke-width="1.2" stroke-dasharray="4 3"/>';
+    }
+    if (carryCap > 0) {
+      const yc = yAt(carryCap);
+      html += '<line x1="' + padL + '" y1="' + yc.toFixed(1) + '" x2="' + (W - padR) + '" y2="' + yc.toFixed(1) + '" stroke="#b45309" stroke-width="1.6" stroke-dasharray="6 4"/>';
+    }
+    const pts = balances.map((v, i) => xAt(i).toFixed(1) + ',' + yAt(v).toFixed(1)).join(' ');
+    html += '<polyline fill="none" stroke="#002868" stroke-width="3" stroke-linejoin="round" stroke-linecap="round" points="' + pts + '"/>';
+    balances.forEach((v, i) => {
+      const cx = xAt(i).toFixed(1), cy = yAt(v).toFixed(1);
+      const fill = v < 0 ? '#b0102f' : '#2e7d32';
+      html += '<circle cx="' + cx + '" cy="' + cy + '" r="4.5" fill="' + fill + '" stroke="#fff" stroke-width="1.5"/>';
+      html += '<text x="' + cx + '" y="' + (H - 10) + '" text-anchor="middle" font-size="11" fill="#5a6578">' + MONTHS[i] + '</text>';
+    });
+    svg.innerHTML = html;
+  }
+
+  function update() {
+    const sched = scheduleEl.value;
+    const annual = Math.max(0, parseFloat(annualEl.value) || 0);
+    const hpd = Math.max(1, parseFloat(hpdEl.value) || 8);
+    const start = Math.max(0, parseFloat(startEl.value) || 0);
+    const maxCap = Math.max(0, parseFloat(maxCapEl.value) || 0);
+    const carryCap = Math.max(0, parseFloat(carryEl.value) || 0);
+    const wage = Math.max(0, parseFloat(wageEl.value) || 0);
+
+    document.getElementById('annualDaysHint').textContent = fmtD(annual, hpd);
+    document.getElementById('carryLegend').style.display = carryCap > 0 ? 'inline-flex' : 'none';
+
+    const periods = PERIODS_TOTAL[sched];
+    const perPeriod = periods > 0 ? annual / periods : 0;
+    const counts = PAY_COUNTS_2027[sched];
+    const { byM, total: totalOff } = readTripsByMonth();
+
+    let bal = start;
+    let totalCapLost = 0;
+    const negMonths = [];
+    const balances = [];
+    const rowsHtml = [];
+
+    for (let m = 0; m < 12; m++) {
+      const rawAccrued = counts[m] * perPeriod;
+      let accrued = rawAccrued;
+      let capHit = false;
+      bal += rawAccrued;
+      if (maxCap > 0 && bal > maxCap) {
+        const lost = bal - maxCap;
+        totalCapLost += lost;
+        accrued = Math.max(0, rawAccrued - lost);
+        bal = maxCap;
+        capHit = true;
+      }
+      const off = byM[m];
+      bal -= off;
+      balances.push(bal);
+      if (bal < -0.001) negMonths.push(MONTHS[m] + ' (' + bal.toFixed(1) + 'h)');
+
+      let badge = '<span class="pill ok">OK</span>';
+      if (bal < -0.001) badge = '<span class="pill neg">Short ' + Math.abs(bal).toFixed(1) + 'h</span>';
+      else if (capHit) badge = '<span class="pill cap">Hit Cap</span>';
+
+      rowsHtml.push(
+        '<tr>' +
+          '<td><strong>' + MONTHS[m] + ' 2027</strong></td>' +
+          '<td class="num">' + counts[m] + '</td>' +
+          '<td class="num">+' + accrued.toFixed(2) + 'h</td>' +
+          '<td class="num">' + (off > 0 ? '-' + off.toFixed(1) + 'h' : '—') + '</td>' +
+          '<td class="num"><strong>' + bal.toFixed(1) + 'h</strong></td>' +
+          '<td class="num">' + (bal / hpd).toFixed(1) + 'd</td>' +
+          '<td>' + badge + '</td>' +
+        '</tr>'
+      );
+    }
+
+    const yearEnd = balances[11];
+    const forfeit = (carryCap > 0 && yearEnd > carryCap) ? (yearEnd - carryCap) : 0;
+
+    document.getElementById('kpiPerCheck').textContent = sched === 'lumpsum' ? fmtH(annual) : fmtH(perPeriod);
+    document.getElementById('kpiPerCheckSub').textContent = sched === 'lumpsum' ? 'Granted Jan 1 (' + fmtD(annual, hpd) + ')' : fmtD(perPeriod, hpd) + ' per pay period';
+
+    document.getElementById('kpiUsed').textContent = fmtH(totalOff);
+    document.getElementById('kpiUsedSub').textContent = fmtD(totalOff, hpd) + ' planned across 2027';
+
+    const endEl = document.getElementById('kpiEnd');
+    endEl.textContent = fmtH(yearEnd);
+    endEl.className = 'v ' + (yearEnd < 0 ? 'bad' : 'good');
+    document.getElementById('kpiEndSub').textContent = fmtD(yearEnd, hpd) + (wage > 0 && yearEnd > 0 ? ' (' + fmt$(yearEnd * wage) + ' value)' : '');
+
+    const riskEl = document.getElementById('kpiRisk');
+    riskEl.textContent = forfeit > 0 ? fmtH(forfeit) : '0 hrs';
+    riskEl.className = 'v ' + (forfeit > 0 ? 'bad' : 'good');
+    document.getElementById('kpiRiskSub').textContent = carryCap === 0
+      ? 'No carryover cap set'
+      : (forfeit > 0
+          ? 'Book ' + fmtD(forfeit, hpd) + ' before Dec 31' + (wage > 0 ? ' (' + fmt$(forfeit * wage) + ' at risk)' : '')
+          : 'Within ' + carryCap + 'h carryover limit');
+
+    const negBanner = document.getElementById('negBanner');
+    if (negMonths.length) {
+      negBanner.style.display = 'block';
+      negBanner.textContent = 'Projected negative PTO balance in: ' + negMonths.join(', ') + '. Adjust trip dates or confirm your employer allows borrowing against future accrual.';
+    } else {
+      negBanner.style.display = 'none';
+    }
+
+    const capBanner = document.getElementById('capBanner');
+    if (totalCapLost > 0.01) {
+      capBanner.style.display = 'block';
+      capBanner.textContent = 'Accrual cap reached: you would forfeit about ' + fmtH(totalCapLost) + ' (' + fmtD(totalCapLost, hpd) + ') during 2027 unless you take time off earlier.';
+    } else {
+      capBanner.style.display = 'none';
+    }
+
+    document.getElementById('schedRows').innerHTML = rowsHtml.join('');
+    drawChart(balances, carryCap);
+  }
+
+  [scheduleEl, annualEl, hpdEl, startEl, maxCapEl, carryEl, wageEl].forEach(el => el.addEventListener('input', update));
+  document.querySelectorAll('.chip[data-annual]').forEach(b => b.addEventListener('click', () => { annualEl.value = b.dataset.annual; update(); }));
+  document.querySelectorAll('.chip[data-hpd]').forEach(b => b.addEventListener('click', () => { hpdEl.value = b.dataset.hpd; update(); }));
+  document.getElementById('addTripBtn').addEventListener('click', () => { if (tripRowsEl.children.length < 20) { createTripRow(); update(); } });
+  document.getElementById('sampleBtn').addEventListener('click', () => { tripRowsEl.innerHTML = ''; SAMPLE_TRIPS.forEach(createTripRow); update(); });
+  document.getElementById('clearBtn').addEventListener('click', () => { tripRowsEl.innerHTML = ''; createTripRow({ name: '', month: 5, hours: 0 }); update(); });
+
+  SAMPLE_TRIPS.forEach(createTripRow);
+  update();
+  document.getElementById('yr').textContent = new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
