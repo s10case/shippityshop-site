@@ -3,21 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Auction Max-Bid Calculator (HiBid, Proxibid, GovDeals) | ShippityShop</title>
-<meta name="description" content="Free online auction max-bid calculator for HiBid, Proxibid, GovDeals, and estate auctions. Factor in buyer's premium, sales tax, eBay selling fees, shipping, and target profit before you bid.">
+<title>Free Auction Max-Bid Calculator (HiBid, Proxibid, GovDeals)</title>
+<meta name="description" content="Free auction max-bid calculator for HiBid, Proxibid, and GovDeals. Include buyer&#x27;s premium, sales tax, selling fees, and shipping to find your top bid.">
 <link rel="canonical" href="https://tools.shippityshop.com/auction-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ShippityShop">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Free Auction Max-Bid Calculator (HiBid, Proxibid, GovDeals)">
+<meta property="og:description" content="Free auction max-bid calculator for HiBid, Proxibid, and GovDeals. Include buyer&#x27;s premium, sales tax, selling fees, and shipping to find your top bid.">
+<meta property="og:url" content="https://tools.shippityshop.com/auction-calculator/">
+<meta property="og:image" content="https://tools.shippityshop.com/images/auction-max-bid-calculator.jpg">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="800">
+<meta property="og:image:alt" content="Auction max-bid calculator preview">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Auction Max-Bid Calculator (HiBid, Proxibid, GovDeals)">
+<meta name="twitter:description" content="Free auction max-bid calculator for HiBid, Proxibid, and GovDeals. Include buyer&#x27;s premium, sales tax, selling fees, and shipping to find your top bid.">
+<meta name="twitter:image" content="https://tools.shippityshop.com/images/auction-max-bid-calculator.jpg">
+<meta name="twitter:image:alt" content="Auction max-bid calculator preview">
 <meta name="theme-color" content="#002868">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="ShippityShop">
-<meta property="og:title" content="Free Auction Max-Bid Calculator (HiBid, Proxibid, GovDeals)">
-<meta property="og:description" content="Calculate your exact maximum auction bid after buyer's premium, sales tax, marketplace fees, shipping, and target profit.">
-<meta property="og:url" content="https://tools.shippityshop.com/auction-calculator/">
-<meta property="og:image" content="https://tools.shippityshop.com/images/auction-max-bid-calculator.jpg">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"ShippityShop Auction Max-Bid Calculator","url":"https://tools.shippityshop.com/auction-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free browser-based max bid calculator for HiBid, Proxibid, GovDeals, and liquidation auctions."}
+{"@context":"https://schema.org","@type":"WebApplication","name":"ShippityShop Auction Max-Bid Calculator","url":"https://tools.shippityshop.com/auction-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free browser-based max bid calculator for HiBid, Proxibid, GovDeals, and liquidation auctions.","isAccessibleForFree":true,"inLanguage":"en","publisher":{"@type":"Organization","name":"ShippityShop","url":"https://tools.shippityshop.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How do I calculate my maximum bid at an auction?","acceptedAnswer":{"@type":"Answer","text":"Start with your expected resale price and subtract marketplace selling fees and shipping, supplies, and prep costs. Then remove your target profit. Divide the remaining amount by the buyer's premium and sales tax factors to get the highest hammer bid that still meets your target."}},{"@type":"Question","name":"Can I enter a buyer's premium that isn't one of the presets?","acceptedAnswer":{"@type":"Answer","text":"Yes. The HiBid, Proxibid, GovDeals, and estate buttons are starting points. Check the terms of the specific auction and type its buyer's premium into the calculator if it differs."}},{"@type":"Question","name":"What if sales tax doesn't apply to the buyer's premium?","acceptedAnswer":{"@type":"Answer","text":"Uncheck the box that applies tax to the hammer price plus the buyer's premium. The calculator will then apply sales tax to the hammer price only. If you won't be charged auction sales tax, enter 0%."}},{"@type":"Question","name":"What's the difference between dollar profit and target ROI?","acceptedAnswer":{"@type":"Answer","text":"Dollar profit sets a fixed amount you want to keep after costs. Target ROI sets your profit as a percentage of your total auction out-of-pocket cost. If no positive bid meets your target, the calculator shows $0.00."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ShippityShop","item":"https://tools.shippityshop.com/"},{"@type":"ListItem","position":2,"name":"Auction Max-Bid Calculator","item":"https://tools.shippityshop.com/auction-calculator/"}]}
 </script>
 <style>
 :root{--navy:#002868;--navy2:#1f3864;--green:#2e7d32;--green-l:#e3f1e4;--red:#b0102f;--red-l:#fde4ea;--ink:#1b2433;--muted:#5a6578;--bg:#f5f7fb;--card:#fff;--border:#d7dfec;--r:14px}
@@ -75,6 +90,8 @@ main{padding:32px 0 56px}
 .faq p{margin:0 0 12px;color:var(--muted);font-size:.95rem}
 footer{background:#001a45;color:#aab7d1;font-size:.88rem;padding:24px 0;text-align:center}
 footer a{color:#fff}
+.faq h3{margin:16px 0 4px;font-size:1rem;color:var(--navy)}
+#related-calculators a{font-weight:600;color:var(--navy)}
 </style>
 </head>
 <body>
@@ -185,11 +202,29 @@ footer a{color:#fff}
     <p>Online liquidation and estate auctions stack a <strong>buyer's premium</strong> (commonly 12.5%&ndash;20%) and <strong>sales tax</strong> on top of your winning hammer bid. In most jurisdictions, sales tax applies to the hammer price plus the buyer's premium: <code>Total Cost = Bid &times; (1 + Buyer's Premium) &times; (1 + Tax)</code>.</p>
     <p>Working backward from your expected resale price minus marketplace selling fees, shipping, and your target profit gives the exact hammer price where you should stop bidding.</p>
   </section>
+  <section class="faq" id="faq">
+    <h2>Auction Max-Bid Calculator FAQ</h2>
+    <h3>How do I calculate my maximum bid at an auction?</h3>
+    <p>Start with your expected resale price and subtract marketplace selling fees and shipping, supplies, and prep costs. Then remove your target profit. Divide the remaining amount by the buyer's premium and sales tax factors to get the highest hammer bid that still meets your target.</p>
+    <h3>Can I enter a buyer's premium that isn't one of the presets?</h3>
+    <p>Yes. The HiBid, Proxibid, GovDeals, and estate buttons are starting points. Check the terms of the specific auction and type its buyer's premium into the calculator if it differs.</p>
+    <h3>What if sales tax doesn't apply to the buyer's premium?</h3>
+    <p>Uncheck the box that applies tax to the hammer price plus the buyer's premium. The calculator will then apply sales tax to the hammer price only. If you won't be charged auction sales tax, enter 0%.</p>
+    <h3>What's the difference between dollar profit and target ROI?</h3>
+    <p>Dollar profit sets a fixed amount you want to keep after costs. Target ROI sets your profit as a percentage of your total auction out-of-pocket cost. If no positive bid meets your target, the calculator shows $0.00.</p>
+  </section>
+  <nav class="faq" id="related-calculators" aria-labelledby="related-calculators-title">
+    <h2 id="related-calculators-title">More free calculators</h2>
+    <p><a href="../ebay-fee-calculator/">Free eBay Fee &amp; Profit Calculator</a>: estimate your net profit and ROI on an eBay sale.</p>
+    <p><a href="../debt-payoff-calculator/">Free Debt Payoff Calculator</a>: compare snowball and avalanche payoff plans.</p>
+    <p><a href="../pto-calculator/">Free 2027 PTO Calculator</a>: estimate vacation hours earned per paycheck and plan time off.</p>
+    <p>Save multiple auction lots, inventory, and sales in the <a href="../#products">All-in-One Reseller &amp; Auction Profit System v2.0</a>.</p>
+  </nav>
 </main>
 
 <footer>
   <div class="wrap">
-    <p><a href="../">&larr; Back to ShippityShop</a> &middot; <a href="https://shippityshopdigital.etsy.com">Shop on Etsy</a></p>
+    <p><a href="../">&larr; Back to ShippityShop</a> &middot; <a href="../ebay-fee-calculator/">eBay Fee &amp; Profit Calculator</a> &middot; <a href="../debt-payoff-calculator/">Debt Payoff Calculator</a> &middot; <a href="../pto-calculator/">2027 PTO Calculator</a> &middot; <a href="https://shippityshopdigital.etsy.com">Shop on Etsy</a></p>
     <p>For estimating purposes only; verify each auction house's exact buyer's premium, card fees, and tax rules.</p>
   </div>
 </footer>

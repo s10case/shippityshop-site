@@ -3,21 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Free Debt Snowball vs. Avalanche Payoff Calculator | ShippityShop</title>
-<meta name="description" content="Free Debt Snowball vs. Avalanche calculator. Compare debt-free dates, total interest saved, payoff order, and month-by-month balance curves side by side with extra payments and lump-sum boosts.">
+<title>Free Debt Snowball vs. Avalanche Calculator | ShippityShop</title>
+<meta name="description" content="Free debt payoff calculator comparing snowball and avalanche methods. See your debt-free date, payoff order, and interest saved with extra payments.">
 <link rel="canonical" href="https://tools.shippityshop.com/debt-payoff-calculator/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ShippityShop">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="Free Debt Snowball vs. Avalanche Calculator | ShippityShop">
+<meta property="og:description" content="Free debt payoff calculator comparing snowball and avalanche methods. See your debt-free date, payoff order, and interest saved with extra payments.">
+<meta property="og:url" content="https://tools.shippityshop.com/debt-payoff-calculator/">
+<meta property="og:image" content="https://tools.shippityshop.com/images/debt-snowball-avalanche-calculator.jpg">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="800">
+<meta property="og:image:alt" content="Debt snowball and avalanche calculator preview">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Free Debt Snowball vs. Avalanche Calculator | ShippityShop">
+<meta name="twitter:description" content="Free debt payoff calculator comparing snowball and avalanche methods. See your debt-free date, payoff order, and interest saved with extra payments.">
+<meta name="twitter:image" content="https://tools.shippityshop.com/images/debt-snowball-avalanche-calculator.jpg">
+<meta name="twitter:image:alt" content="Debt snowball and avalanche calculator preview">
 <meta name="theme-color" content="#002868">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="ShippityShop">
-<meta property="og:title" content="Free Debt Snowball vs. Avalanche Payoff Calculator">
-<meta property="og:description" content="Compare Debt Snowball and Debt Avalanche side by side. See your debt-free date, total interest saved, and exact payoff order in seconds.">
-<meta property="og:url" content="https://tools.shippityshop.com/debt-payoff-calculator/">
-<meta property="og:image" content="https://tools.shippityshop.com/images/debt-snowball-avalanche-calculator.jpg">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebApplication","name":"ShippityShop Debt Snowball vs. Avalanche Payoff Calculator","url":"https://tools.shippityshop.com/debt-payoff-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free browser-based Debt Snowball and Debt Avalanche payoff calculator comparing debt-free dates, interest saved, and payoff order."}
+{"@context":"https://schema.org","@type":"WebApplication","name":"ShippityShop Debt Snowball vs. Avalanche Payoff Calculator","url":"https://tools.shippityshop.com/debt-payoff-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Free browser-based Debt Snowball and Debt Avalanche payoff calculator comparing debt-free dates, interest saved, and payoff order.","isAccessibleForFree":true,"inLanguage":"en","publisher":{"@type":"Organization","name":"ShippityShop","url":"https://tools.shippityshop.com/"}}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the difference between Debt Snowball and Debt Avalanche?","acceptedAnswer":{"@type":"Answer","text":"Both methods pay the minimum on every debt and roll freed-up minimums plus any extra budget onto one focus debt at a time. Debt Avalanche puts extra money toward the highest-APR debt first, which mathematically saves the most interest. Debt Snowball targets the smallest balance first so you eliminate individual accounts sooner for faster psychological wins."}},{"@type":"Question","name":"Why does rolling over minimum payments matter so much?","acceptedAnswer":{"@type":"Answer","text":"When you pay off your first debt, keeping your total monthly payment the same—rather than reducing it—creates a snowball effect. Even a small $50 or $100 extra payment can shave years and thousands of dollars in interest off a multi-debt payoff timeline."}},{"@type":"Question","name":"What if a minimum payment doesn't cover monthly interest?","acceptedAnswer":{"@type":"Answer","text":"If a debt's monthly interest (Balance × APR ÷ 12) is greater than or equal to its minimum payment, the balance will grow instead of shrink until you apply extra money to it. This calculator flags that automatically so you can adjust your budget."}}]}
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"ShippityShop","item":"https://tools.shippityshop.com/"},{"@type":"ListItem","position":2,"name":"Debt Payoff Calculator","item":"https://tools.shippityshop.com/debt-payoff-calculator/"}]}
 </script>
 <style>
 :root{--navy:#002868;--navy2:#1f3864;--blue:#2563eb;--green:#2e7d32;--green-l:#e3f1e4;--red:#b0102f;--red-l:#fde4ea;--ink:#1b2433;--muted:#5a6578;--bg:#f5f7fb;--card:#fff;--border:#d7dfec;--r:14px}
@@ -106,6 +121,9 @@ table.order td.num,table.order th.num{text-align:right}
 footer{background:#eef2f8;color:var(--muted);text-align:center;padding:28px 0;font-size:.88rem}
 footer p{margin:6px 0}
 footer a{color:var(--navy);text-decoration:none;font-weight:600}
+#related-calculators{margin-top:24px}
+#related-calculators p{margin:0 0 12px}
+#related-calculators a{font-weight:600;color:var(--navy)}
 </style>
 </head>
 <body>
@@ -264,11 +282,17 @@ footer a{color:var(--navy);text-decoration:none;font-weight:600}
     <h3>What if a minimum payment doesn't cover monthly interest?</h3>
     <p>If a debt's monthly interest (Balance &times; APR &divide; 12) is greater than or equal to its minimum payment, the balance will grow instead of shrink until you apply extra money to it. This calculator flags that automatically so you can adjust your budget.</p>
   </section>
+  <nav class="faq" id="related-calculators" aria-labelledby="related-calculators-title">
+    <h2 id="related-calculators-title">More free calculators</h2>
+    <p><a href="../auction-calculator/">Free Auction Max-Bid Calculator</a>: work out the highest auction bid that still meets your resale profit goal.</p>
+    <p><a href="../ebay-fee-calculator/">Free eBay Fee &amp; Profit Calculator</a>: estimate your net profit and ROI on an eBay sale.</p>
+    <p><a href="../pto-calculator/">Free 2027 PTO Calculator</a>: estimate vacation hours earned per paycheck and plan time off.</p>
+  </nav>
 </main>
 
 <footer>
   <div class="wrap">
-    <p><a href="../">ShippityShop Home</a> &middot; <a href="../auction-calculator/">Free Max-Bid Calculator</a> &middot; <a href="../ebay-fee-calculator/">Free eBay Fee Calculator</a> &middot; <a href="https://shippityshopdigital.etsy.com">Etsy Shop</a></p>
+    <p><a href="../">ShippityShop Home</a> &middot; <a href="../auction-calculator/">Free Max-Bid Calculator</a> &middot; <a href="../ebay-fee-calculator/">Free eBay Fee Calculator</a> &middot; <a href="../pto-calculator/">2027 PTO Calculator</a> &middot; <a href="https://shippityshopdigital.etsy.com">Etsy Shop</a></p>
     <p>Estimates assume monthly compounding and fixed minimum payments. Organizing and estimating tool only, not financial or legal advice.</p>
     <p>&copy; <span id="yr">2026</span> ShippityShop.</p>
   </div>
